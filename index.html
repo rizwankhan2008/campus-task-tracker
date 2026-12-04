@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>Campus Task Tracker</h1>
+      <p class="subtitle">A simple space to plan assignments, projects and everyday tasks.</p>
+    </header>
+
+    <section class="panel">
+      <form id="task-form">
+        <label for="task-input">What do you need to get done?</label>
+        <div class="input-row">
+          <input id="task-input" type="text" placeholder="e.g. Revise Unit 3" maxlength="100" required>
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+
+      <div class="toolbar">
+        <div>
+          <h2>Your tasks</h2>
+          <p id="task-count">0 tasks remaining</p>
+        </div>
+        <select id="filter" aria-label="Filter tasks">
+          <option value="all">All tasks</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+
+      <ul id="task-list" aria-live="polite"></ul>
+      <p id="empty-state">No tasks yet. Add your first task above.</p>
+    </section>
+
+    <footer>Made for students • Your tasks stay in this browser</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
